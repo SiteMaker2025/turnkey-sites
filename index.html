@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SiteMaker — сайты под ключ</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --dark:#020617;
+  --dark-grad:radial-gradient(circle at top,#1e293b,#020617);
+  --light:#ffffff;
+  --text:#0f172a;
+  --muted:#475569;
+  --primary:#22c55e;
+  --primary-dark:#16a34a;
+}
+
+*{margin:0;padding:0;box-sizing:border-box}
+body{
+  font-family:Inter,sans-serif;
+  background:var(--light);
+  color:var(--text);
+  line-height:1.7;
+}
+
+header{
+  position:sticky;
+  top:0;
+  z-index:1000;
+  background:rgba(2,6,23,.9);
+  backdrop-filter:blur(12px);
+  padding:20px 64px;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+}
+header strong{color:#fff;font-size:22px}
+nav a{
+  color:#cbd5f5;
+  margin-left:32px;
+  text-decoration:none;
+  font-weight:500;
+}
+
+section{padding:120px 40px}
+.container{max-width:1200px;margin:auto}
+
+.dark{
+  background:var(--dark-grad);
+  color:#fff;
+}
+.light{
+  background:var(--light);
+}
+
+h1{font-size:56px;margin-bottom:24px}
+h2{text-align:center;font-size:44px;margin-bottom:22px}
+.desc{
+  text-align:center;
+  max-width:760px;
+  margin:0 auto 64px;
+  font-size:18px;
+  color:var(--muted);
+}
+.dark .desc{color:#cbd5f5}
+
+.btn{
+  display:inline-block;
+  background:linear-gradient(135deg,var(--primary),var(--primary-dark));
+  padding:18px 48px;
+  border-radius:16px;
+  font-weight:600;
+  text-decoration:none;
+  color:#022c22;
+}
+
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:44px}
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:48px}
+
+.card{
+  background:#fff;
+  border-radius:26px;
+  padding:48px 44px;
+  box-shadow:0 30px 80px rgba(0,0,0,.08);
+}
+.dark .card{
+  background:linear-gradient(180deg,#020617,#1e293b);
+  box-shadow:0 40px 90px rgba(0,0,0,.45);
+}
+.card h3{font-size:22px;margin-bottom:18px}
+.price{font-size:26px;font-weight:700;margin-bottom:24px}
+.card p{color:var(--muted)}
+.dark .card p{color:#cbd5f5}
+
+.project-card a{
+  display:inline-block;
+  margin-top:18px;
+  padding:14px 34px;
+  border-radius:14px;
+  border:2px solid var(--primary);
+  color:var(--primary);
+  text-decoration:none;
+  font-weight:600;
+}
+
+footer{
+  background:var(--dark);
+  color:#94a3b8;
+  text-align:center;
+  padding:34px;
+}
+
+@media(max-width:900px){
+  .grid-2,.grid-3{grid-template-columns:1fr}
+  h1{font-size:40px}
+}
+</style>
+</head>
+<body>
+
+<header>
+  <strong>WEB STUDIO</strong>
+  <nav>
+    <a href="#projects">Проекты</a>
+    <a href="#prices">Цены</a>
+    <a href="#contact">Контакты</a>
+  </nav>
+</header>
+
+<section class="dark">
+  <div class="container" style="text-align:center">
+    <h1>Сайты под ключ для бизнеса</h1>
+    <p class="desc">Разрабатываю сайты, которые выглядят современно, вызывают доверие и помогают бизнесу получать заявки.</p>
+    <a href="https://t.me/Kingsiman" class="btn">Обсудить проект</a>
+  </div>
+</section>
+
+<section class="light" id="projects">
+  <div class="container">
+    <h2>Примеры выполненных работ</h2>
+    <p class="desc">Реальные проекты, выполненные под конкретные задачи.</p>
+    <div class="grid-2">
+      <div class="card project-card">
+        <h3>Спортивный лендинг</h3>
+        <p>Одностраничный сайт под тематику автоспорта.</p>
+        <a href="https://sitemaker2025.github.io/formula1">Открыть проект</a>
+      </div>
+      <div class="card project-card">
+        <h3>Коммерческий сайт</h3>
+        <p>Сайт для презентации услуг и заявок.</p>
+        <a href="https://sitemaker2025.github.io/-/">Открыть проект</a>
+      </div>
+      <div class="card project-card">
+        <h3>Лендинг на Tilda</h3>
+        <p>Быстрый запуск проекта.</p>
+        <a href="https://morrrrrison.tilda.ws/page102883986.html">Открыть проект</a>
+      </div>
+      <div class="card project-card">
+        <h3>Сайт услуг на Tilda</h3>
+        <p>Многоэкранный сайт.</p>
+        <a href="https://morrrrrison.tilda.ws/page102879656.html">Открыть проект</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="dark" id="prices">
+  <div class="container">
+    <h2>Форматы сайтов и стоимость</h2>
+    <div class="grid-3">
+      <div class="card">
+        <h3>Лендинг</h3>
+        <div class="price">от 8 500 ₸</div>
+        <p><strong>Базовый</strong> — аккуратный продающий сайт.</p>
+        <p><strong>Расширенный</strong> — усиленная структура и дизайн.</p>
+      </div>
+      <div class="card">
+        <h3>Многостраничный сайт</h3>
+        <div class="price">от 10 000 ₸</div>
+        <p><strong>Базовый</strong> — основные страницы.</p>
+        <p><strong>Расширенный</strong> — сложная логика и анимации.</p>
+      </div>
+      <div class="card">
+        <h3>Сайт на Tilda</h3>
+        <div class="price">от 5 000 ₸</div>
+        <p><strong>Стартовый</strong> — стандартные блоки.</p>
+        <p><strong>Премиум</strong> — Zero Block и кастомизация.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="light">
+  <div class="container">
+    <h2>Почему стоит заказать сайт у меня</h2>
+    <p class="desc">
+      Я подхожу к созданию сайтов как к решению бизнес-задачи, а не просто к красивой картинке.
+    </p>
+
+    <div class="grid-3">
+      <div class="card">
+        <h3>Ориентация на результат</h3>
+        <p>
+          Сайт проектируется с упором на заявки, понятную структуру и удобство для клиента,
+          а не просто ради внешнего вида.
+        </p>
+      </div>
+
+      <div class="card">
+        <h3>Чистый и современный дизайн</h3>
+        <p>
+          Использую актуальные визуальные решения, аккуратную типографику и логичную компоновку блоков,
+          чтобы сайт выглядел профессионально и вызывал доверие.
+        </p>
+      </div>
+
+      <div class="card">
+        <h3>Прозрачная работа</h3>
+        <p>
+          Вы понимаете, что делается на каждом этапе: от структуры и дизайна до финального запуска.
+          Без скрытых условий и неожиданностей.
+        </p>
+      </div>
+
+      <div class="card">
+        <h3>Адаптация под все устройства</h3>
+        <p>
+          Сайт корректно отображается на телефонах, планшетах и компьютерах,
+          что важно для рекламы и удобства пользователей.
+        </p>
+      </div>
+
+      <div class="card">
+        <h3>Разумные сроки</h3>
+        <p>
+          Работаю без затягивания сроков, но и без спешки — результат важнее формальной скорости.
+        </p>
+      </div>
+
+      <div class="card">
+        <h3>Поддержка после запуска</h3>
+        <p>
+          После сдачи проекта остаюсь на связи, помогаю с вопросами и при необходимости
+          вношу правки.
+        </p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="dark">
+  <div class="container">
+    <h2>Оплата и условия</h2>
+    <p class="desc"><strong>Всё максимально просто и прозрачно.</strong></p>
+    <p class="desc">
+      Оплата производится переводом после согласования объёма работ и стоимости проекта.
+      Все вопросы по оплате и подтверждение перевода проходят напрямую в Telegram.
+      <br><br>
+      Никаких посредников и скрытых условий — вы всегда понимаете, за что платите и на каком этапе находится проект.
+    </p>
+  </div>
+</section>
+
+<section class="light">
+  <div class="container">
+    <h2>Отзывы клиентов</h2>
+    <p class="desc">
+      Несколько отзывов от клиентов, с которыми уже удалось поработать.
+    </p>
+
+    <div class="grid-3">
+      <div class="card">
+        <p>
+          «Сайт получился аккуратным и понятным. Все пожелания были учтены,
+          правки вносились быстро, результатом остался доволен.»
+        </p>
+        <p><strong>— Клиент, коммерческий сайт</strong></p>
+      </div>
+
+      <div class="card">
+        <p>
+          «Нужен был простой, но современный лендинг. Работа выполнена в срок,
+          структура сайта продумана, выглядит профессионально.»
+        </p>
+        <p><strong>— Клиент, лендинг</strong></p>
+      </div>
+
+      <div class="card">
+        <p>
+          «Понравилось, что всё объяснялось простым языком.
+          Понимал, за что плачу и на каком этапе находится проект.»
+        </p>
+        <p><strong>— Клиент, сайт на Tilda</strong></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="dark" id="contact">
+  <div class="container" style="text-align:center">
+    <h2>Готовы обсудить проект?</h2>
+    <p class="desc">Нажмите на кнопку ниже чтобы связаться со мной</p>
+    <a href="https://t.me/Kingsiman" class="btn">Связаться в Telegram</a>
+  </div>
+</section>
+
+<footer>© 2026 SiteMaker</footer>
+
+</body>
+</html>
